@@ -1,2 +1,2 @@
-# ITM-Tickets-Global-The-World-Tour-2026-
+# Festival Dos Mundos
 Trabajo Final Programacion Distribuida
